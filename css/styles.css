@@ -1,0 +1,93 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    font-family: 'Pacifico', cursive;
+    padding: 0;
+}
+body{
+    background: linear-gradient(to right,#2d388a,#2e2c2c);
+}
+.imagee{
+    width: 40px;
+    height: 40px;
+    margin-left: 10px;
+    margin-inline: 5px;
+}
+.to-do{
+    
+    max-width: 540px;  
+    width: 100%; 
+    width: 540px;
+    margin: 100px auto 30px;
+    /* background-color: #9489eb ; */
+    border-radius: 10px;
+    background-color: white;
+
+}
+.to-do h2{
+    color: #1d1c1b;
+    font-weight: bold;
+    margin-left: 20px;
+}
+.hh{
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+input{
+    flex: 1; 
+    border: none;
+    outline: none;
+    background-color: transparent;
+    border-radius: 10px;
+    padding: 10px;
+    font-weight: 14px;
+    font-family: 'Pacifico', cursive;
+    background-color: rgba(226, 224, 224, 0.378);
+}
+button{
+    border: none;
+    outline: none;
+    padding: 16px 40px;
+    background: #ff5945;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 40px;
+}
+ul li{
+    list-style: none;
+    padding: 12px 8px 12px 50px;
+    font-size: 17px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+}
+/* to add circle before task */
+ul li::before{
+    content: " ";
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+background-image: url(images/uncheck.jpg);
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    top: 10px;
+    left: 8px;
+}
+.checked{
+    text-decoration: line-through;
+    color: #555;
+}
+.checked::before{
+    background-image: url(download33.jpg)
+
+}
+.btn-clear{
+    /* background-color: #555555af; */
+    padding: 5px;
+    margin: 3px;
+    background: #ff5945;
+}

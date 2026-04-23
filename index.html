@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>to-Do list</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+        
+        <div class="to-do">
+            <h2>To-Do List  <img src="hhtodo.jpg" class="imagee"></h2>
+            <div class="hh">
+        <input type="text" placeholder="Add your mission " id="inputbox">
+        <button onclick=" addTask() ">Add</button>
+    </div>
+    <ul id="list">
+        <!-- <li class="checked">Task 1</li>
+        <li>Task 2</li>
+        <li>Task 3</li> -->
+    </ul>
+
+     <button onclick="clearAll()" class="btn-clear d-none" id="btnn">Finish All Tasks</button>
+        </div>
+        
+
+        <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
